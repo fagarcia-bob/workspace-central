@@ -13,7 +13,9 @@
         "python.defaultInterpreterPath": "/usr/local/bin/python"
       },
       "extensions": [
-        "ms-python.python"
+        "ms-python.python",
+        "GitHub.copilot",
+        "GitHub.copilot-chat"
       ]
     }
   }
